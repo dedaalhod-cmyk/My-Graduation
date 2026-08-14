@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#05060d">
+<title>دعوة مناقشة مشروع التخرج | إعادة تأهيل مطار دير الزور الدولي</title>
+<meta name="description" content="دعوة لحضور مناقشة مشروع التخرج: إعادة تأهيل مطار دير الزور الدولي — الأحد 23/08/2026 الساعة 09:00">
+<meta property="og:title" content="دعوة مناقشة مشروع التخرج — إعادة تأهيل مطار دير الزور الدولي">
+<meta property="og:description" content="الأحد 23/08/2026 — الساعة 09:00 — كلية الهندسة المدنية، جامعة الفرات">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@300;400;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* ==========================================================================
+   TOKENS
+   ========================================================================== */
+:root{
+  --night-deep:#05060d;
+  --night-mid:#12173a;
+  --night-horizon:#241a4d;
+  --gold:#e8c874;
+  --gold-soft:#f1e0a8;
+  --cream:#f3ecd9;
+  --amber:#ffb020;
+  --ink:#1a1330;
+  --line: rgba(232,200,116,0.25);
+}
+
+/* ==========================================================================
+   RESET & BASE
+   ========================================================================== */
+*,*::before,*::after{ box-sizing:border-box; }
+html{
+  scroll-behavior:smooth;
+  overscroll-behavior-y:contain;
+}
+html,body{ margin:0; padding:0; }
+body{
+  min-height:100%;
+  background:
+    radial-gradient(ellipse 1200px 700px at 50% -8%, var(--night-horizon) 0%, transparent 60%),
+    linear-gradient(180deg, var(--night-mid) 0%, var(--night-deep) 55%, #020308 100%);
+  background-attachment:fixed;
+  color:var(--cream);
+  font-family:'Cairo',sans-serif;
+  -webkit-tap-highlight-color:transparent;
+  overflow-x:hidden;
+}
+body.locked{ height:100%; overflow:hidden; }
+img,svg{ display:block; max-width:100%; }
+a{ color:inherit; }
+::selection{ background:var(--gold); color:var(--ink); }
+::-webkit-scrollbar{ width:8px; }
+::-webkit-scrollbar-track{ background:transparent; }
+::-webkit-scrollbar-thumb{ background:rgba(232,200,116,0.35); border-radius:4px; }
+
+:focus-visible{ outline:2px solid var(--gold-soft); outline-offset:3px; }
+
+/* ==========================================================================
+   BACKGROUND LAYERS
+   ========================================================================== */
+#page-progress{
+  position:fixed; top:0; right:0; left:0; height:3px;
+  background:linear-gradient(90deg,var(--gold),var(--amber));
+  width:0%; z-index:900; transition:width .12s linear;
+}
+#bg-canvas{
+  position:fixed; inset:0; width:100%; height:100%; display:block;
+  z-index:0; pointer-events:none;
+}
+#content{ position:relative; z-index:1; }
+
+/* ==========================================================================
+   SPLASH / GATE SCREEN
+   ========================================================================== */
+#splash{
+  position:fixed; inset:0; z-index:1000; display:flex; align-items:center; justify-content:center;
+  background:
+    radial-gradient(ellipse 900px 600px at 50% 8%, var(--night-horizon) 0%, transparent 62%),
+    linear-gradient(180deg, var(--night-mid), var(--night-deep) 70%);
+  padding:1.5rem;
+  transition:opacity .85s ease;
+}
+#splash.splash-hide{ opacity:0; pointer-events:none; }
+.splash-card{ text-align:center; max-width:400px; }
+.splash-emblem{ width:58px; height:58px; margin:0 auto 1.4rem; color:var(--gold); opacity:.92; }
+.splash-kicker{
+  font-family:'JetBrains Mono',monospace; letter-spacing:.32em; font-size:.68rem;
+  color:var(--gold); text-transform:uppercase; margin-bottom:1rem;
+}
+.splash-title{
+  font-family:'Aref Ruqaa',serif; font-size:clamp(1.7rem,7.5vw,2.35rem); color:var(--cream);
+  margin:0 0 .6rem; line-height:1.45;
+}
+.splash-sub{ font-size:.92rem; color:rgba(243,236,217,.62); margin:0 0 2.3rem; }
+.enter-btn{
+  font-family:'Cairo',sans-serif; font-weight:700; font-size:1.02rem;
+  color:var(--ink); background:linear-gradient(135deg,var(--gold-soft),var(--gold));
+  border:none; border-radius:999px; padding:.95rem 2.3rem; cursor:pointer;
+  box-shadow:0 8px 30px rgba(232,200,116,.3), 0 0 0 1px rgba(255,255,255,.15) inset;
+  transition:transform .25s ease, box-shadow .25s ease;
+}
+.enter-btn:hover{ transform:translateY(-2px); box-shadow:0 12px 34px rgba(232,200,116,.42); }
+.enter-btn:active{ transform:translateY(0); }
+.splash-hint{ margin-top:1rem; font-size:.75rem; color:rgba(243,236,217,.4); letter-spacing:.02em; }
+.splash-plane{ width:30px; height:30px; margin:1.6rem auto 0; color:var(--gold); animation:splashDrift 3.2s ease-in-out infinite; }
+@keyframes splashDrift{ 0%,100%{ transform:translateY(0) rotate(0deg);} 50%{ transform:translateY(-8px) rotate(-6deg);} }
+
+/* ==========================================================================
+   SHARED SECTION STYLES
+   ========================================================================== */
+.section{ max-width:640px; margin:0 auto; padding:5.2rem 1.5rem; position:relative; }
+.kicker{
+  display:flex; align-items:center; gap:.6rem; font-family:'JetBrains Mono',monospace;
+  font-size:.7rem; letter-spacing:.26em; text-transform:uppercase; color:var(--gold); margin-bottom:1rem;
+}
+.kicker::before{ content:''; width:26px; height:1px; background:var(--gold); opacity:.6; }
+h2.section-title{
+  font-family:'Aref Ruqaa',serif; font-size:clamp(1.6rem,6vw,2.3rem); margin:0 0 1rem;
+  color:var(--cream); line-height:1.5;
+}
+.section p.lede{ font-size:1rem; line-height:2; color:rgba(243,236,217,.82); margin:0; }
+.topic-icon{ width:44px; height:44px; margin-bottom:1.2rem; color:var(--gold); }
+
+.reveal{
+  opacity:0; transform:translateY(26px);
+  transition:opacity .8s cubic-bezier(.16,.8,.3,1), transform .8s cubic-bezier(.16,.8,.3,1);
+}
+.reveal.in-view{ opacity:1; transform:none; }
+.reveal-delay-1{ transition-delay:.12s; }
+.reveal-delay-2{ transition-delay:.24s; }
+.reveal-delay-3{ transition-delay:.36s; }
+
+/* ==========================================================================
+   HERO
+   ========================================================================== */
+#hero{
+  min-height:100vh; min-height:100svh;
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+  text-align:center; padding:2rem 1.5rem; position:relative;
+}
+.hero-kicker{
+  font-family:'JetBrains Mono',monospace; font-size:.72rem; letter-spacing:.3em;
+  color:var(--gold); text-transform:uppercase; margin-bottom:1.2rem;
+}
+.hero-title{
+  font-family:'Aref Ruqaa',serif; font-size:clamp(2.3rem,10vw,4rem); line-height:1.3; margin:0;
+  color:var(--gold);
+}
+@supports (background-clip:text) or (-webkit-background-clip:text){
+  .hero-title{
+    background:linear-gradient(180deg,#fff8e6,var(--gold));
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+}
+.hero-sub{ font-size:clamp(1.05rem,4vw,1.4rem); color:var(--cream); margin:.7rem 0 1.9rem; }
+.hero-names{ display:flex; flex-direction:column; align-items:center; gap:1rem; }
+.eng-line{ display:flex; flex-direction:column; align-items:center; gap:.28rem; }
+.eng-title{
+  font-family:'JetBrains Mono',monospace; font-size:.66rem; letter-spacing:.22em;
+  text-transform:uppercase; color:var(--gold); opacity:.85;
+}
+.eng-name{ font-weight:700; font-size:1.08rem; color:var(--gold-soft); }
+.scroll-cue{
+  position:absolute; bottom:2rem; left:50%; transform:translateX(-50%);
+  display:flex; flex-direction:column; align-items:center; gap:.4rem;
+  font-size:.8rem; color:rgba(243,236,217,.6); animation:bob 2.4s ease-in-out infinite;
+}
+.scroll-cue svg{ width:17px; height:17px; }
+@keyframes bob{ 0%,100%{ transform:translate(-50%,0);} 50%{ transform:translate(-50%,8px);} }
+
+#runway-track{ position:relative; height:195vh; }
+
+/* ==========================================================================
+   BOARDING PASS
+   ========================================================================== */
+.ticket-wrap{ perspective:1000px; }
+.ticket{
+  background:var(--cream); color:var(--ink); border-radius:18px; overflow:hidden;
+  box-shadow:0 30px 60px rgba(0,0,0,.45), 0 0 0 1px rgba(0,0,0,.04);
+}
+.ticket-top{ padding:1.6rem 1.6rem 1.2rem; }
+.ticket-brand{
+  display:flex; justify-content:space-between; align-items:center; gap:.5rem;
+  font-family:'JetBrains Mono',monospace; font-size:.66rem; letter-spacing:.14em;
+  color:rgba(26,19,48,.55); text-transform:uppercase; margin-bottom:1.15rem; direction:ltr;
+}
+.ticket-flight-code{ color:var(--ink); font-weight:700; }
+.ticket-route{ display:flex; align-items:center; gap:.7rem; margin-bottom:1.5rem; }
+.ticket-route .pt{ flex:1; min-width:0; }
+.ticket-route .pt.end{ text-align:left; }
+.ticket-route .city{ display:block; font-family:'Aref Ruqaa',serif; font-size:1.18rem; }
+.ticket-route .sub{
+  display:block; font-family:'JetBrains Mono',monospace; direction:ltr; text-align:right;
+  font-size:.62rem; color:rgba(26,19,48,.5); margin-top:.2rem; letter-spacing:.04em;
+}
+.ticket-route .pt.end .sub{ text-align:left; }
+.ticket-route .plane-ico{ width:20px; height:20px; color:var(--gold); flex-shrink:0; }
+.ticket-route .dash{ flex:1.4; border-top:1.5px dashed rgba(26,19,48,.32); position:relative; top:1px; }
+.ticket-grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:1.1rem 1.1rem; }
+.ticket-field label{
+  display:block; font-family:'JetBrains Mono',monospace; font-size:.6rem; letter-spacing:.1em;
+  color:rgba(26,19,48,.5); text-transform:uppercase; margin-bottom:.28rem; direction:ltr; text-align:right;
+}
+.ticket-field .val{ font-weight:700; font-size:.94rem; }
+.ticket-perf{ position:relative; border-top:2px dashed rgba(26,19,48,.26); }
+.ticket-perf::before,.ticket-perf::after{
+  content:''; position:absolute; top:-11px; width:22px; height:22px; border-radius:50%;
+  background:var(--night-deep);
+}
+.ticket-perf::before{ right:-11px; }
+.ticket-perf::after{ left:-11px; }
+.ticket-stub{
+  padding:1.2rem 1.6rem 1.5rem; display:flex; align-items:center; justify-content:space-between; gap:1rem;
+}
+.ticket-stub .stub-text{ font-size:.7rem; color:rgba(26,19,48,.6); line-height:1.7; }
+.barcode{ display:flex; gap:2px; height:34px; align-items:flex-end; flex-shrink:0; }
+.barcode span{ display:block; width:2px; background:var(--ink); }
+
+/* ==========================================================================
+   COMMITTEE / CREW
+   ========================================================================== */
+.crew-grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:.9rem; }
+.crew-card{
+  background:rgba(18,23,58,.55); border:1px solid var(--line); border-radius:16px;
+  padding:1.25rem 1rem; text-align:center; backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
+}
+.crew-badge{ width:36px; height:36px; margin:0 auto .7rem; color:var(--gold); }
+.crew-name{ font-weight:700; font-size:.92rem; color:var(--cream); line-height:1.5; }
+.crew-role{ font-size:.7rem; color:rgba(243,236,217,.55); margin-top:.25rem; }
+
+/* ==========================================================================
+   DEPARTURE BOARD
+   ========================================================================== */
+.board{
+  background:#0a0a0a; border-radius:10px; padding:1.4rem 1.2rem;
+  border:1px solid rgba(255,176,32,.18);
+  box-shadow:0 20px 50px rgba(0,0,0,.5), inset 0 0 40px rgba(255,176,32,.04);
+  position:relative; overflow:hidden;
+}
+.board::before{
+  content:''; position:absolute; inset:0; pointer-events:none;
+  background:repeating-linear-gradient(180deg, rgba(255,255,255,.025) 0px, rgba(255,255,255,.025) 1px, transparent 1px, transparent 3px);
+}
+.board-row{
+  display:flex; justify-content:space-between; align-items:baseline; gap:1rem;
+  padding:.64rem 0; border-bottom:1px dashed rgba(255,176,32,.14);
+  font-family:'JetBrains Mono',monospace; position:relative;
+}
+.board-row:last-child{ border-bottom:none; }
+.board-label{ font-size:.66rem; letter-spacing:.16em; color:rgba(255,176,32,.55); white-space:nowrap; }
+.board-value{ font-size:.9rem; color:var(--amber); direction:ltr; text-align:left; }
+.board-value.ar{ direction:rtl; text-align:right; }
+
+/* ==========================================================================
+   COUNTDOWN
+   ========================================================================== */
+.countdown-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:.5rem; max-width:380px; margin:0 auto; }
+.count-unit{
+  background:rgba(18,23,58,.55); border:1px solid var(--line); border-radius:14px;
+  padding:.85rem .15rem; text-align:center;
+  backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
+}
+.count-value{ font-family:'JetBrains Mono',monospace; font-size:1.5rem; font-weight:600; color:var(--gold-soft); display:block; }
+.count-value.pulse{ animation:pulse .5s ease; }
+@keyframes pulse{ 0%{ transform:scale(1);} 40%{ transform:scale(1.16); color:#fff8e6;} 100%{ transform:scale(1);} }
+.count-label{ font-size:.64rem; color:rgba(243,236,217,.55); margin-top:.25rem; }
+
+/* ==========================================================================
+   LOCATION
+   ========================================================================== */
+.map-btn{
+  display:inline-flex; align-items:center; gap:.55rem; margin-top:1.3rem;
+  font-family:'Cairo',sans-serif; font-weight:700; font-size:.9rem; color:var(--ink);
+  background:linear-gradient(135deg,var(--gold-soft),var(--gold)); border:none; border-radius:999px;
+  padding:.8rem 1.6rem; text-decoration:none; box-shadow:0 8px 24px rgba(232,200,116,.28);
+}
+.map-btn svg{ width:15px; height:15px; }
+
+/* ==========================================================================
+   CLOSING
+   ========================================================================== */
+#closing{ text-align:center; padding-bottom:8rem; }
+.closing-div{ width:56px; height:1px; background:var(--gold); opacity:.5; margin:0 auto 2rem; }
+.closing-line{ font-family:'Aref Ruqaa',serif; font-size:clamp(1.7rem,7vw,2.4rem); color:var(--cream); margin:0 0 1.2rem; }
+.closing-sig{ font-size:.92rem; color:rgba(243,236,217,.65); line-height:1.9; }
+
+/* ==========================================================================
+   RESPONSIVE
+   ========================================================================== */
+@media (min-width:720px){
+  .ticket-grid{ grid-template-columns:repeat(4,1fr); }
+  .crew-grid{ grid-template-columns:repeat(4,1fr); }
+}
+@media (max-width:360px){
+  .count-value{ font-size:1.25rem; }
+  .count-label{ font-size:.58rem; }
+}
+
+/* ==========================================================================
+   REDUCED MOTION
+   ========================================================================== */
+@media (prefers-reduced-motion:reduce){
+  html{ scroll-behavior:auto; }
+  .reveal{ transition:none; opacity:1; transform:none; }
+  .scroll-cue, .splash-plane{ animation:none; }
+  .count-value.pulse{ animation:none; }
+}
+</style>
+</head>
+<body class="locked">
+
+<!-- =========================================================
+     SPLASH / GATE SCREEN
+     ========================================================= -->
+<div id="splash">
+  <div class="splash-card">
+    <svg class="splash-emblem" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="24" cy="24" r="19"/>
+      <path d="M24 8v6M24 34v6M8 24h6M34 24h6"/>
+      <path d="M24 24 L30 15 L26 26 L17 32 Z" fill="currentColor" stroke="none" opacity=".85"/>
+    </svg>
+    <div class="splash-kicker">GATE · بوابة الدعوة</div>
+    <h1 class="splash-title">دعوة مناقشة مشروع التخرج</h1>
+    <p class="splash-sub">كلية الهندسة المدنية — جامعة الفرات</p>
+    <button class="enter-btn" id="enterBtn" type="button">🛫 ابدأ الرحلة</button>
+    <div class="splash-hint">اضغط للدخول إلى الدعوة</div>
+    <svg class="splash-plane" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-3 2v1.5l4.5-1.5 4.5 1.5V21l-3-2v-5.5l8 2.5z"/>
+    </svg>
+  </div>
+</div>
+
+<div id="page-progress" aria-hidden="true"></div>
+<canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+<main id="content">
+
+  <!-- ===================== HERO ===================== -->
+  <section id="hero">
+    <div class="hero-kicker">بكل التقدير والاحترام</div>
+    <h1 class="hero-title">دعوتكم تشرّفنا</h1>
+    <p class="hero-sub">لحضور مناقشة مشروع التخرج</p>
+    <div class="hero-names">
+      <div class="eng-line"><span class="eng-title">المهندس</span><span class="eng-name">عبيده شكري الحدو</span></div>
+      <div class="eng-line"><span class="eng-title">المهندس</span><span class="eng-name">عبدالله ناظم العلوش</span></div>
+    </div>
+    <div class="scroll-cue">
+      <span>مرّروا للأسفل لتقلع الرحلة</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+    </div>
+  </section>
+
+  <!-- scroll-distance driver for the 3D takeoff sequence -->
+  <div id="runway-track" aria-hidden="true"></div>
+
+  <!-- ===================== TOPIC ===================== -->
+  <section id="topic" class="section">
+    <svg class="topic-icon reveal" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M18 44h12M20 44V26h8v18M14 26h20l-3-10H17l-3 10z"/>
+      <path d="M24 16V6M18 10l6-4 6 4"/>
+    </svg>
+    <div class="kicker reveal reveal-delay-1">TOPIC · موضوع المناقشة</div>
+    <h2 class="section-title reveal reveal-delay-2">إعادة تأهيل مطار دير الزور الدولي</h2>
+  </section>
+
+  <!-- ===================== BOARDING PASS ===================== -->
+  <section id="boarding" class="section">
+    <div class="kicker reveal">BOARDING PASS · بطاقة الصعود</div>
+    <div class="ticket-wrap reveal reveal-delay-1">
+      <div class="ticket">
+        <div class="ticket-top">
+          <div class="ticket-brand">
+            <span>DEIR EZZOR ENG. · CIVIL DEPT.</span>
+            <span class="ticket-flight-code">CE-2026</span>
+          </div>
+          <div class="ticket-route">
+            <div class="pt">
+              <span class="city">سنوات الدراسة</span>
+              <span class="sub">FROM</span>
+            </div>
+            <svg class="plane-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-3 2v1.5l4.5-1.5 4.5 1.5V21l-3-2v-5.5l8 2.5z"/></svg>
+            <div class="dash"></div>
+            <div class="pt end">
+              <span class="city">التخرج</span>
+              <span class="sub">TO</span>
+            </div>
+          </div>
+          <div class="ticket-grid">
+            <div class="ticket-field"><label>CAPTAIN</label><div class="val">عبيده شكري الحدو</div></div>
+            <div class="ticket-field"><label>CO-CAPTAIN</label><div class="val">عبدالله ناظم العلوش</div></div>
+            <div class="ticket-field"><label>GATE</label><div class="val">الهندسة المدنية</div></div>
+            <div class="ticket-field"><label>DATE</label><div class="val">23 / 08 / 2026</div></div>
+          </div>
+        </div>
+        <div class="ticket-perf"></div>
+        <div class="ticket-stub">
+          <div class="stub-text">TIME 09:00 · قاعات البترول سابقًا<br>جامعة الفرات</div>
+          <div class="barcode" id="barcode"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== COMMITTEE ===================== -->
+  <section id="committee" class="section">
+    <div class="kicker reveal">CREW · اللجنة المشرفة</div>
+    <h2 class="section-title reveal reveal-delay-1">اللجنة المشرفة على المناقشة</h2>
+    <div class="crew-grid">
+      <div class="crew-card reveal">
+        <svg class="crew-badge" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="15"/><path d="M10 24c4-3 9-3 14 0M24 24c5-3 10-3 14 0M24 15v18"/></svg>
+        <div class="crew-name">د. بشار عبد النور</div>
+        <div class="crew-role">دكتور — عضو اللجنة</div>
+      </div>
+      <div class="crew-card reveal reveal-delay-1">
+        <svg class="crew-badge" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="15"/><path d="M10 24c4-3 9-3 14 0M24 24c5-3 10-3 14 0M24 15v18"/></svg>
+        <div class="crew-name">د. ريم خرتش</div>
+        <div class="crew-role">دكتورة — عضو اللجنة</div>
+      </div>
+      <div class="crew-card reveal reveal-delay-2">
+        <svg class="crew-badge" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="15"/><path d="M10 24c4-3 9-3 14 0M24 24c5-3 10-3 14 0M24 15v18"/></svg>
+        <div class="crew-name">م. هدى الحموي</div>
+        <div class="crew-role">مهندسة — عضو اللجنة</div>
+      </div>
+      <div class="crew-card reveal reveal-delay-3">
+        <svg class="crew-badge" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="15"/><path d="M10 24c4-3 9-3 14 0M24 24c5-3 10-3 14 0M24 15v18"/></svg>
+        <div class="crew-name">م. عبدالرزاق السليم</div>
+        <div class="crew-role">مهندس — عضو اللجنة</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== DEPARTURE BOARD ===================== -->
+  <section id="departure" class="section">
+    <div class="kicker reveal">لوحة الرحلة</div>
+    <div class="board reveal reveal-delay-1" id="board">
+      <div class="board-row"><span class="board-label">FLIGHT</span><span class="board-value ar" data-final="مناقشة مشروع التخرج">—</span></div>
+      <div class="board-row"><span class="board-label">TOPIC</span><span class="board-value ar" data-final="إعادة تأهيل مطار دير الزور">—</span></div>
+      <div class="board-row"><span class="board-label">GATE</span><span class="board-value ar" data-final="الهندسة المدنية · الفرات">—</span></div>
+      <div class="board-row"><span class="board-label">HALL</span><span class="board-value ar" data-final="قاعات البترول سابقًا">—</span></div>
+      <div class="board-row"><span class="board-label">DATE</span><span class="board-value" data-final="23 · 08 · 2026">—</span></div>
+      <div class="board-row"><span class="board-label">TIME</span><span class="board-value" data-final="09 : 00">—</span></div>
+      <div class="board-row"><span class="board-label">STATUS</span><span class="board-value" data-final="ON TIME ✓">—</span></div>
+    </div>
+  </section>
+
+  <!-- ===================== COUNTDOWN ===================== -->
+  <section id="countdown-sec" class="section" style="text-align:center">
+    <div class="kicker reveal" style="justify-content:center">الإقلاع خلال</div>
+    <div class="countdown-grid reveal reveal-delay-1">
+      <div class="count-unit"><span class="count-value" id="cd-days">00</span><div class="count-label">يوم</div></div>
+      <div class="count-unit"><span class="count-value" id="cd-hours">00</span><div class="count-label">ساعة</div></div>
+      <div class="count-unit"><span class="count-value" id="cd-mins">00</span><div class="count-label">دقيقة</div></div>
+      <div class="count-unit"><span class="count-value" id="cd-secs">00</span><div class="count-label">ثانية</div></div>
+    </div>
+  </section>
+
+  <!-- ===================== LOCATION ===================== -->
+  <section id="location" class="section" style="text-align:center">
+    <svg class="topic-icon reveal" style="margin-inline:auto" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-7.5 7-12a7 7 0 1 0-14 0c0 4.5 7 12 7 12z"/><circle cx="12" cy="9" r="2.4"/></svg>
+    <div class="kicker reveal reveal-delay-1" style="justify-content:center">الوجهة</div>
+    <h2 class="section-title reveal reveal-delay-2">كلية الهندسة المدنية</h2>
+    <p class="lede reveal reveal-delay-3">جامعة الفرات — قاعات البترول سابقًا<br>الأحد 23 آب (أغسطس) 2026 — الساعة 09:00 صباحًا</p>
+    <a class="map-btn reveal reveal-delay-3" href="https://www.google.com/maps/search/?api=1&query=%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D8%A9%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%AA" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-7.5 7-12a7 7 0 1 0-14 0c0 4.5 7 12 7 12z"/><circle cx="12" cy="9" r="2"/></svg>
+      افتح الموقع على الخريطة
+    </a>
+  </section>
+
+  <!-- ===================== CLOSING ===================== -->
+  <section id="closing" class="section">
+    <div class="closing-div reveal"></div>
+    <p class="closing-line reveal reveal-delay-1">نتشرّف بحضوركم</p>
+    <p class="closing-sig reveal reveal-delay-2">بكل الشكر والتقدير<br>عبيده وعبدالله</p>
+  </section>
+
+</main>
+
+<script src="https://unpkg.com/three@0.128.0/build/three.min.js"></script>
+<script>
+(function(){
+  'use strict';
+
+  /* ==========================================================================
+     ENTRY / SPLASH
+     ========================================================================== */
+  var body = document.body;
+  var splash = document.getElementById('splash');
+  var enterBtn = document.getElementById('enterBtn');
+  var sceneStarted = false;
+
+  function enterInvitation(){
+    body.classList.remove('locked');
+    splash.classList.add('splash-hide');
+    setTimeout(function(){ splash.style.display = 'none'; }, 900);
+
+    if(!sceneStarted){
+      sceneStarted = true;
+      try{ initScene(); }catch(e){ console.warn('3D scene failed to start:', e); }
+    }
+
+    initReveal();
+    initBoardScramble();
+    buildBarcode();
+    startCountdown();
+
+    window.addEventListener('scroll', onPageScroll, {passive:true});
+    onPageScroll();
+  }
+
+  enterBtn.addEventListener('click', enterInvitation);
+  enterBtn.addEventListener('keyup', function(e){
+    if(e.key === 'Enter' || e.key === ' ') enterInvitation();
+  });
+
+  /* ==========================================================================
+     PAGE PROGRESS + FLIGHT SCROLL PROGRESS
+     ========================================================================== */
+  var progressBar = document.getElementById('page-progress');
+  var runwayTrack = document.getElementById('runway-track');
+  var flightProgress = 0;
+  var flightRawProgress = 0;
+
+  function onPageScroll(){
+    var de = document.documentElement;
+    var scrollTop = de.scrollTop || body.scrollTop;
+    var scrollH = (de.scrollHeight || body.scrollHeight) - de.clientHeight;
+    progressBar.style.width = (scrollH > 0 ? (scrollTop / scrollH) * 100 : 0) + '%';
+
+    if(runwayTrack){
+      var rect = runwayTrack.getBoundingClientRect();
+      var vh = window.innerHeight;
+      var total = runwayTrack.offsetHeight - vh;
+      var into = -rect.top;
+      flightRawProgress = total > 0 ? into / total : 0;
+      flightProgress = Math.min(1, Math.max(0, flightRawProgress));
+    }
+  }
+
+  /* ==========================================================================
+     REVEAL ON SCROLL
+     ========================================================================== */
+  function initReveal(){
+    var els = document.querySelectorAll('.reveal');
+    if(!('IntersectionObserver' in window)){
+      for(var i=0;i<els.length;i++){ els[i].classList.add('in-view'); }
+      return;
+    }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in-view');
+          io.unobserve(entry.target);
+        }
+      });
+    }, {threshold:0.18});
+    els.forEach(function(el){ io.observe(el); });
+  }
+
+  /* ==========================================================================
+     DEPARTURE BOARD — SCRAMBLE-IN TEXT EFFECT
+     ========================================================================== */
+  var SCRAMBLE_CHARS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789أبجدهوزحطيكلمنسعفصقرشتثخذضظغ';
+
+  function scrambleTo(el, finalText, duration){
+    duration = duration || 650;
+    var len = finalText.length;
+    var start = performance.now();
+    function frame(now){
+      var p = Math.min(1, (now - start) / duration);
+      var reveal = Math.floor(p * len);
+      var out = '';
+      for(var i=0;i<len;i++){
+        var ch = finalText[i];
+        if(i < reveal || ch === ' ' || ch === '·' || ch === ':'){
+          out += ch;
+        } else {
+          out += SCRAMBLE_CHARS[(Math.random() * SCRAMBLE_CHARS.length) | 0];
+        }
+      }
+      el.textContent = out;
+      if(p < 1){ requestAnimationFrame(frame); }
+      else{ el.textContent = finalText; }
+    }
+    requestAnimationFrame(frame);
+  }
+
+  function initBoardScramble(){
+    var board = document.getElementById('board');
+    if(!board) return;
+    var done = false;
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting && !done){
+          done = true;
+          var values = board.querySelectorAll('.board-value');
+          values.forEach(function(el, i){
+            setTimeout(function(){ scrambleTo(el, el.getAttribute('data-final'), 700); }, i * 160);
+          });
+          io.disconnect();
+        }
+      });
+    }, {threshold:0.3});
+    io.observe(board);
+  }
+
+  /* ==========================================================================
+     TICKET BARCODE
+     ========================================================================== */
+  function buildBarcode(){
+    var el = document.getElementById('barcode');
+    if(!el) return;
+    var html = '';
+    for(var i=0;i<26;i++){
+      var w = Math.random() < 0.22 ? 3 : 2;
+      var h = 14 + Math.random() * 20;
+      html += '<span style="width:' + w + 'px;height:' + h.toFixed(0) + 'px;"></span>';
+    }
+    el.innerHTML = html;
+  }
+
+  /* ==========================================================================
+     COUNTDOWN
+     ========================================================================== */
+  var EVENT_DATE = new Date('2026-08-23T09:00:00+03:00');
+
+  function pad(n){ return String(n).padStart(2, '0'); }
+
+  function setUnit(id, value){
+    var el = document.getElementById(id);
+    if(!el) return;
+    var str = pad(value);
+    if(el.textContent !== str){
+      el.textContent = str;
+      el.classList.remove('pulse');
+      void el.offsetWidth;
+      el.classList.add('pulse');
+    }
+  }
+
+  function tickCountdown(){
+    var diff = EVENT_DATE.getTime() - Date.now();
+    if(diff < 0) diff = 0;
+    var days = Math.floor(diff / 86400000);
+    var hours = Math.floor((diff % 86400000) / 3600000);
+    var mins = Math.floor((diff % 3600000) / 60000);
+    var secs = Math.floor((diff % 60000) / 1000);
+    setUnit('cd-days', days);
+    setUnit('cd-hours', hours);
+    setUnit('cd-mins', mins);
+    setUnit('cd-secs', secs);
+  }
+
+  function startCountdown(){
+    tickCountdown();
+    setInterval(tickCountdown, 1000);
+  }
+
+  /* ==========================================================================
+     3D SCENE — NIGHT SKY, RUNWAY, TAKEOFF SEQUENCE
+     ========================================================================== */
+  var REDUCED_MOTION = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+
+  var RUNWAY_LENGTH = 150, RUNWAY_WIDTH = 11, RUNWAY_CENTER_X = -25, RUNWAY_Y = -1.0;
+  var START_X = -88, ROTATE_X = 20, CLIMB_X = 48, CLIMB_Y = 15, FADE_X = 75, FADE_Y = 23;
+  var MAX_PITCH = 0.30, CRUISE_PITCH = 0.11;
+  var TAXI_END = 0.42, CLIMB_END = 0.82;
+  var IDLE_OPACITY = 0.4, IDLE_SCALE = 0.5;
+
+  var scene, camera, renderer, clockObj, glowTex;
+  var planeGroup, wheelGroups = [], planeMaterials = [], navTail;
+  var clouds = [];
+  var starsMat = null;
+
+  function lerp(a,b,t){ return a + (b - a) * t; }
+  function easeOutCubic(t){ return 1 - Math.pow(1 - t, 3); }
+
+  function createGlowTexture(){
+    var c = document.createElement('canvas');
+    c.width = c.height = 128;
+    var ctx = c.getContext('2d');
+    var g = ctx.createRadialGradient(64,64,0,64,64,64);
+    g.addColorStop(0, 'rgba(255,255,255,0.95)');
+    g.addColorStop(0.35, 'rgba(255,255,255,0.4)');
+    g.addColorStop(1, 'rgba(255,255,255,0)');
+    ctx.fillStyle = g;
+    ctx.fillRect(0,0,128,128);
+    return new THREE.CanvasTexture(c);
+  }
+
+  function createRunwayTexture(){
+    var c = document.createElement('canvas');
+    c.width = 256; c.height = 128;
+    var ctx = c.getContext('2d');
+    ctx.fillStyle = '#22252c';
+    ctx.fillRect(0,0,256,128);
+    ctx.fillStyle = '#cfc4a0';
+    ctx.fillRect(0,8,256,5);
+    ctx.fillRect(0,115,256,5);
+    ctx.fillRect(48,60,90,10);
+    var tex = new THREE.CanvasTexture(c);
+    tex.wrapS = THREE.RepeatWrapping;
+    tex.wrapT = THREE.ClampToEdgeWrapping;
+    tex.repeat.set(30,1);
+    return tex;
+  }
+
+  function buildGround(){
+    var ground = new THREE.Mesh(
+      new THREE.PlaneGeometry(700,700,1,1),
+      new THREE.MeshStandardMaterial({color:0x050710, roughness:1, metalness:0})
+    );
+    ground.rotation.x = -Math.PI/2;
+    ground.position.y = RUNWAY_Y - 0.06;
+    scene.add(ground);
+
+    var runway = new THREE.Mesh(
+      new THREE.PlaneGeometry(RUNWAY_LENGTH, RUNWAY_WIDTH, 1, 1),
+      new THREE.MeshStandardMaterial({map:createRunwayTexture(), roughness:0.95, metalness:0.05})
+    );
+    runway.rotation.x = -Math.PI/2;
+    runway.position.set(RUNWAY_CENTER_X, RUNWAY_Y, 0);
+    scene.add(runway);
+  }
+
+  function addRunwayLights(){
+    var geo = new THREE.SphereGeometry(0.11,6,6);
+    var mat = new THREE.MeshBasicMaterial({color:0xfff1c4});
+    for(var x=-95; x<=45; x+=6){
+      [-5.0, 5.0].forEach(function(z){
+        var s = new THREE.Mesh(geo, mat);
+        s.position.set(x, RUNWAY_Y + 0.1, z);
+        scene.add(s);
+        var glow = new THREE.Sprite(new THREE.SpriteMaterial({map:glowTex, color:0xfff1c4, transparent:true, blending:THREE.AdditiveBlending, depthWrite:false}));
+        glow.scale.set(1.3,1.3,1);
+        glow.position.copy(s.position);
+        scene.add(glow);
+      });
+    }
+  }
+
+  function buildMoon(){
+    var moon = new THREE.Mesh(
+      new THREE.SphereGeometry(6,14,10),
+      new THREE.MeshStandardMaterial({color:0xfff2d6, emissive:0xfff2d6, emissiveIntensity:0.85, roughness:0.9})
+    );
+    moon.position.set(65,55,-115);
+    scene.add(moon);
+
+    var glow = new THREE.Sprite(new THREE.SpriteMaterial({map:glowTex, color:0xfff2d6, transparent:true, blending:THREE.AdditiveBlending, depthWrite:false}));
+    glow.scale.set(48,48,1);
+    glow.position.copy(moon.position);
+    scene.add(glow);
+
+    var light = new THREE.DirectionalLight(0xcfd8ff, 0.7);
+    light.position.copy(moon.position);
+    scene.add(light);
+    scene.add(light.target);
+
+    var horizonGlow = new THREE.Sprite(new THREE.SpriteMaterial({map:glowTex, color:0x6a4fb0, transparent:true, opacity:0.5, blending:THREE.AdditiveBlending, depthWrite:false}));
+    horizonGlow.scale.set(140,80,1);
+    horizonGlow.position.set(CLIMB_X, 6, -55);
+    scene.add(horizonGlow);
+  }
+
+  function buildStars(count){
+    count = count || 1500;
+    var positions = new Float32Array(count*3);
+    var scales = new Float32Array(count);
+    var phases = new Float32Array(count);
+    for(var i=0;i<count;i++){
+      var radius = 190 + Math.random()*70;
+      var theta = Math.random()*Math.PI*2;
+      var phi = Math.acos(Math.random()*0.88);
+      positions[i*3]   = radius*Math.sin(phi)*Math.cos(theta);
+      positions[i*3+1] = radius*Math.cos(phi) + 20;
+      positions[i*3+2] = radius*Math.sin(phi)*Math.sin(theta);
+      scales[i] = 1.0 + Math.random()*2.4;
+      phases[i] = Math.random()*Math.PI*2;
+    }
+    var geo = new THREE.BufferGeometry();
+    geo.setAttribute('position', new THREE.BufferAttribute(positions,3));
+    geo.setAttribute('aScale', new THREE.BufferAttribute(scales,1));
+    geo.setAttribute('aPhase', new THREE.BufferAttribute(phases,1));
+
+    var vert = [
+      'attribute float aScale;',
+      'attribute float aPhase;',
+      'uniform float uTime;',
+      'varying float vAlpha;',
+      'void main(){',
+      '  vec4 mv = modelViewMatrix * vec4(position,1.0);',
+      '  float tw = 0.5 + 0.5 * sin(uTime * 1.4 + aPhase);',
+      '  vAlpha = 0.35 + 0.65 * tw;',
+      '  gl_PointSize = aScale * (300.0 / -mv.z);',
+      '  gl_Position = projectionMatrix * mv;',
+      '}'
+    ].join('\n');
+    var frag = [
+      'precision mediump float;',
+      'varying float vAlpha;',
+      'uniform vec3 uColor;',
+      'void main(){',
+      '  float d = length(gl_PointCoord - vec2(0.5));',
+      '  if(d > 0.5) discard;',
+      '  float edge = smoothstep(0.5, 0.0, d);',
+      '  gl_FragColor = vec4(uColor, edge * vAlpha);',
+      '}'
+    ].join('\n');
+
+    starsMat = new THREE.ShaderMaterial({
+      uniforms:{ uTime:{value:0}, uColor:{value:new THREE.Color(0xfff2d6)} },
+      vertexShader:vert, fragmentShader:frag,
+      transparent:true, depthWrite:false, blending:THREE.AdditiveBlending
+    });
+    var points = new THREE.Points(geo, starsMat);
+    scene.add(points);
+  }
+
+  function makeCloudMesh(){
+    var group = new THREE.Group();
+    var mat = new THREE.MeshStandardMaterial({color:0x3a4570, transparent:true, opacity:0.5, roughness:1, flatShading:true});
+    var puffs = 4 + Math.floor(Math.random()*3);
+    for(var i=0;i<puffs;i++){
+      var s = new THREE.Mesh(new THREE.IcosahedronGeometry(1+Math.random()*0.7,0), mat);
+      s.position.set((Math.random()-0.5)*3.2, (Math.random()-0.5)*0.5, (Math.random()-0.5)*1.6);
+      s.scale.set(1.5,0.7,1.15);
+      group.add(s);
+    }
+    return group;
+  }
+
+  function initClouds(){
+    for(var i=0;i<7;i++){
+      var c = makeCloudMesh();
+      var s = 3 + Math.random()*4.5;
+      c.scale.setScalar(s);
+      c.position.set(-110+Math.random()*280, 22+Math.random()*28, -50-Math.random()*90);
+      c.userData.speed = REDUCED_MOTION ? 0 : (0.05+Math.random()*0.09);
+      scene.add(c);
+      clouds.push(c);
+    }
+  }
+
+  function updateClouds(){
+    clouds.forEach(function(c){
+      c.position.x += c.userData.speed;
+      if(c.position.x > 170) c.position.x = -170;
+    });
+  }
+
+  function buildPlane(){
+    var goldMat = new THREE.MeshStandardMaterial({color:0xf1e5c0, metalness:0.25, roughness:0.35, side:THREE.DoubleSide, transparent:true});
+    var darkGoldMat = new THREE.MeshStandardMaterial({color:0xe8d9a8, metalness:0.3, roughness:0.3, side:THREE.DoubleSide, transparent:true});
+    var creamMat = new THREE.MeshStandardMaterial({color:0xf7ecc9, metalness:0.25, roughness:0.3, side:THREE.DoubleSide, transparent:true});
+    var metalMat = new THREE.MeshStandardMaterial({color:0xd8cd9f, metalness:0.4, roughness:0.35, side:THREE.DoubleSide, transparent:true});
+    var darkMetalMat = new THREE.MeshStandardMaterial({color:0xcabf90, metalness:0.4, roughness:0.35, side:THREE.DoubleSide, transparent:true});
+    planeMaterials = [goldMat, darkGoldMat, creamMat, metalMat, darkMetalMat];
+
+    planeGroup = new THREE.Group();
+
+    function fuselageSegment(x, len, rFront, rBack, mat){
+      var geo = new THREE.CylinderGeometry(rFront, rBack, len, 24, 1);
+      var mesh = new THREE.Mesh(geo, mat);
+      mesh.rotation.z = Math.PI/2;
+      mesh.position.x = x;
+      return mesh;
+    }
+    planeGroup.add(fuselageSegment(0.6, 2.4, 0.42, 0.55, goldMat));
+    planeGroup.add(fuselageSegment(-1.4, 1.6, 0.3, 0.42, goldMat));
+    planeGroup.add(fuselageSegment(-2.65, 0.9, 0.08, 0.3, darkGoldMat));
+
+    var nose = new THREE.Mesh(new THREE.SphereGeometry(0.42,24,16), creamMat);
+    nose.scale.set(1.6,1,1);
+    nose.position.x = 1.8;
+    planeGroup.add(nose);
+
+    var canopy = new THREE.Mesh(new THREE.SphereGeometry(0.35,20,16,0,Math.PI*2,0,Math.PI/1.7), creamMat);
+    canopy.scale.set(1.4,0.85,0.75);
+    canopy.position.set(0.35,0.5,0);
+    planeGroup.add(canopy);
+    var canopyRim = new THREE.Mesh(new THREE.TorusGeometry(0.32,0.03,10,24), creamMat);
+    canopyRim.rotation.x = Math.PI/2;
+    canopyRim.position.set(0.35,0.32,0);
+    canopyRim.scale.set(1.4,1,0.75);
+    planeGroup.add(canopyRim);
+
+    function makeWing(mirror){
+      var wing = new THREE.Group();
+      var shape = new THREE.Shape();
+      shape.moveTo(0.55,0); shape.lineTo(0.5,-2.5); shape.lineTo(0.2,-3.1);
+      shape.lineTo(-0.15,-3.0); shape.lineTo(-0.45,-2.4); shape.lineTo(-0.5,0); shape.lineTo(0.55,0);
+      var extrude = new THREE.ExtrudeGeometry(shape, {depth:0.1, bevelEnabled:true, bevelThickness:0.02, bevelSize:0.02, bevelSegments:3});
+      var wingMesh = new THREE.Mesh(extrude, goldMat);
+      wingMesh.rotation.x = -Math.PI/2;
+      wingMesh.position.set(0.4,-0.05,0);
+      if(mirror) wingMesh.scale.y = -1;
+      wing.add(wingMesh);
+
+      var tipShape = new THREE.Shape();
+      tipShape.moveTo(0.35,-2.85); tipShape.lineTo(0.2,-3.1); tipShape.lineTo(-0.15,-3.0);
+      tipShape.lineTo(-0.3,-2.75); tipShape.lineTo(0.35,-2.85);
+      var tipEx = new THREE.ExtrudeGeometry(tipShape, {depth:0.1, bevelEnabled:true, bevelThickness:0.02, bevelSize:0.02, bevelSegments:3});
+      var tipMesh = new THREE.Mesh(tipEx, creamMat);
+      tipMesh.rotation.x = -Math.PI/2;
+      tipMesh.position.set(0.4,-0.049,0);
+      if(mirror) tipMesh.scale.y = -1;
+      wing.add(tipMesh);
+      return wing;
+    }
+    planeGroup.add(makeWing(false));
+    planeGroup.add(makeWing(true));
+
+    function tailWing(mirror){
+      var shape = new THREE.Shape();
+      shape.moveTo(0.2,0); shape.lineTo(0.2,-1.0); shape.lineTo(-0.05,-0.95); shape.lineTo(-0.2,0); shape.lineTo(0.2,0);
+      var ex = new THREE.ExtrudeGeometry(shape, {depth:0.07, bevelEnabled:true, bevelThickness:0.015, bevelSize:0.015, bevelSegments:3});
+      var mesh = new THREE.Mesh(ex, goldMat);
+      mesh.rotation.x = -Math.PI/2;
+      mesh.position.set(-2.75,0.15,0);
+      if(mirror) mesh.scale.y = -1;
+      return mesh;
+    }
+    planeGroup.add(tailWing(false));
+    planeGroup.add(tailWing(true));
+
+    var finShape = new THREE.Shape();
+    finShape.moveTo(0,0); finShape.lineTo(-0.35,0.15); finShape.lineTo(-0.55,0.75);
+    finShape.lineTo(-0.3,0.95); finShape.lineTo(0.1,0.9); finShape.lineTo(0.15,0.3); finShape.lineTo(0,0);
+    var finEx = new THREE.ExtrudeGeometry(finShape, {depth:0.08, bevelEnabled:true, bevelThickness:0.015, bevelSize:0.015, bevelSegments:3});
+    var fin = new THREE.Mesh(finEx, darkGoldMat);
+    fin.position.set(-2.85,0.1,-0.04);
+    planeGroup.add(fin);
+
+    var finTipShape = new THREE.Shape();
+    finTipShape.moveTo(-0.3,0.95); finTipShape.lineTo(-0.55,0.75); finTipShape.lineTo(-0.42,0.98); finTipShape.lineTo(-0.3,0.95);
+    var finTipEx = new THREE.ExtrudeGeometry(finTipShape, {depth:0.09, bevelEnabled:true, bevelThickness:0.015, bevelSize:0.015, bevelSegments:3});
+    var finTipMesh = new THREE.Mesh(finTipEx, creamMat);
+    finTipMesh.position.set(-2.85,0.1,-0.045);
+    planeGroup.add(finTipMesh);
+
+    function wheel(z){
+      var g = new THREE.Group();
+      var strut = new THREE.Mesh(new THREE.CylinderGeometry(0.03,0.03,0.4,12), darkMetalMat);
+      strut.position.set(0.4,-0.55,z);
+      g.add(strut);
+      var w = new THREE.Mesh(new THREE.CylinderGeometry(0.22,0.22,0.12,20), darkMetalMat);
+      w.rotation.x = Math.PI/2;
+      w.position.set(0.4,-0.78,z);
+      g.add(w);
+      return g;
+    }
+    var gearL = wheel(0.9), gearR = wheel(-0.9);
+    planeGroup.add(gearL); planeGroup.add(gearR);
+    wheelGroups = [gearL, gearR];
+
+    var navGeo = new THREE.SphereGeometry(0.055,8,8);
+    var navRed = new THREE.Mesh(navGeo, new THREE.MeshBasicMaterial({color:0xff3b3b, transparent:true}));
+    navRed.position.set(0.55,-0.02,-2.95);
+    planeGroup.add(navRed);
+    var navGreen = new THREE.Mesh(navGeo, new THREE.MeshBasicMaterial({color:0x39ff6a, transparent:true}));
+    navGreen.position.set(0.55,-0.02,2.95);
+    planeGroup.add(navGreen);
+    navTail = new THREE.Mesh(navGeo, new THREE.MeshBasicMaterial({color:0xffffff, transparent:true}));
+    navTail.position.set(-2.88,0.32,-0.05);
+    planeGroup.add(navTail);
+    planeMaterials.push(navRed.material, navGreen.material, navTail.material);
+
+    planeGroup.position.set(START_X, 0, 0);
+    scene.add(planeGroup);
+  }
+
+  function setGearVisible(v){
+    wheelGroups.forEach(function(g){ g.visible = v; });
+  }
+  function setPlaneOpacity(o){
+    planeMaterials.forEach(function(m){ m.opacity = o; });
+  }
+
+  function applyFlightAnimation(elapsed){
+    var p = flightProgress;
+    var baseX, baseY, pitch = 0, opacity = 1, scale = 1, gearOn = true;
+
+    /* baseX/baseY = the plane's core flight path, with NO secondary wobble.
+       The camera tracks these exact values, so it can never fall out of sync
+       with the plane no matter how fast the person scrolls. */
+    if(p <= TAXI_END){
+      var t = p / TAXI_END;
+      baseX = lerp(START_X, ROTATE_X, t);
+      baseY = 0;
+      pitch = 0;
+      gearOn = true;
+    } else if(p <= CLIMB_END){
+      var t2 = (p - TAXI_END) / (CLIMB_END - TAXI_END);
+      var te = easeOutCubic(t2);
+      baseX = lerp(ROTATE_X, CLIMB_X, te);
+      baseY = lerp(0, CLIMB_Y, te);
+      pitch = lerp(0, MAX_PITCH, te);
+      gearOn = t2 < 0.22;
+    } else {
+      var t3 = (p - CLIMB_END) / (1 - CLIMB_END);
+      baseX = lerp(CLIMB_X, FADE_X, t3);
+      baseY = lerp(CLIMB_Y, FADE_Y, t3);
+      pitch = lerp(MAX_PITCH, CRUISE_PITCH, t3);
+      opacity = lerp(1, IDLE_OPACITY, t3);
+      scale = lerp(1, IDLE_SCALE, t3);
+      gearOn = false;
+    }
+
+    /* x/y = what actually gets rendered for the plane mesh, base path plus a
+       tiny taxi-bounce. The camera intentionally ignores this small jitter. */
+    var x = baseX;
+    var y = baseY + (p <= TAXI_END && !REDUCED_MOTION ? Math.sin(elapsed*13)*0.02*(p/TAXI_END) : 0);
+
+    if(flightRawProgress >= 1.02 && !REDUCED_MOTION){
+      var it = elapsed*0.4;
+      x = FADE_X + Math.sin(it)*4;
+      y = FADE_Y + Math.sin(it*0.7)*0.7;
+      pitch = CRUISE_PITCH + Math.sin(it*0.5)*0.04;
+      opacity = IDLE_OPACITY;
+      scale = IDLE_SCALE;
+      gearOn = false;
+      baseX = FADE_X; baseY = FADE_Y;
+    }
+
+    planeGroup.position.set(x,y,0);
+    planeGroup.rotation.z = pitch;
+    planeGroup.scale.setScalar(scale);
+    setGearVisible(gearOn);
+    setPlaneOpacity(opacity);
+
+    if(navTail){
+      navTail.material.opacity = opacity * (0.4 + 0.6*Math.abs(Math.sin(elapsed*3)));
+    }
+
+    camera.position.set(baseX + 16, Math.max(6, baseY*0.4 + 6), 13);
+    camera.lookAt(baseX, Math.max(2.5, baseY*0.6 + 2.5), 0);
+  }
+
+  function onResize(){
+    camera.aspect = window.innerWidth / window.innerHeight;
+    camera.updateProjectionMatrix();
+    renderer.setSize(window.innerWidth, window.innerHeight);
+  }
+
+  function loop(){
+    requestAnimationFrame(loop);
+    clockObj.getDelta();
+    var elapsed = clockObj.getElapsedTime();
+    if(starsMat) starsMat.uniforms.uTime.value = REDUCED_MOTION ? 0 : elapsed;
+    updateClouds();
+    applyFlightAnimation(elapsed);
+    renderer.render(scene, camera);
+  }
+
+  function initScene(){
+    if(typeof THREE === 'undefined'){ console.warn('Three.js not available — decorative scene skipped'); return; }
+    var canvas = document.getElementById('bg-canvas');
+
+    scene = new THREE.Scene();
+    scene.fog = new THREE.FogExp2(0x0a0f22, 0.0075);
+
+    camera = new THREE.PerspectiveCamera(48, window.innerWidth/window.innerHeight, 0.1, 900);
+
+    renderer = new THREE.WebGLRenderer({canvas:canvas, antialias:true, alpha:true});
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+
+    glowTex = createGlowTexture();
+
+    scene.add(new THREE.HemisphereLight(0x22305a, 0x05060c, 0.55));
+    scene.add(new THREE.AmbientLight(0x1a2340, 0.35));
+
+    buildGround();
+    addRunwayLights();
+    buildMoon();
+    buildStars();
+    initClouds();
+    buildPlane();
+
+    clockObj = new THREE.Clock();
+    window.addEventListener('resize', onResize);
+    requestAnimationFrame(loop);
+  }
+
+})();
+</script>
+</body>
+</html>
